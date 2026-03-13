@@ -1,0 +1,3 @@
+/* light theme */
+.root { -fx-background-color: white; }
+.label { -fx-text-fill: black; -fx-font-size: 14px; }

@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "apply patch",
+			"type": "shell",
+			"command": "apply_patch <<'PATCH'\n*** Begin Patch\n*** Update File: src/com/example/optical/AddProductForm.java\n@@\n-        window.setTitle( Add Product);\n+        window.setTitle(\"Add Product\");\n@@\n-        idField.setPromptText(Product ID);\n+        idField.setPromptText(\"Product ID\");\n@@\n-        nameField.setPromptText(Product Name);\n+        nameField.setPromptText(\"Product Name\");\n@@\n-        categoryBox.getItems().addAll(\n-            Frames,\n-            Lenses,\n-            Contact Lens,\n-            Accessories,\n-            Cleaner\n-        );\n+        categoryBox.getItems().addAll(\n+            \"Frames\",\n+            \"Lenses\",\n+            \"Contact Lens\",\n+            \"Accessories\",\n+            \"Cleaner\"\n+        );\n@@\n-        categoryBox.setPromptText(Select Category);\n+        categoryBox.setPromptText(\"Select Category\");\n@@\n-        priceField.setPromptText(Price);\n+        priceField.setPromptText(\"Price\");\n@@\n-        qtyField.setPromptText(Quantity);\n+        qtyField.setPromptText(\"Quantity\");\n@@\n-        Button saveBtn = new Button(Save Product);\n+        Button saveBtn = new Button(\"Save Product\");\n@@\n-        layout.getChildren().addAll(\n-            new Label(Add New Product),\n+        layout.getChildren().addAll(\n+            new Label(\"Add New Product\"),\n@@\n-        scene.getStylesheets().add(\n-            getClass().getResource(/style.css).toExternalForm()\n-        );\n+        scene.getStylesheets().add(\n+            getClass().getResource(\"/style.css\").toExternalForm()\n+        );\n*** End Patch\nPATCH\n",
+			"args": [],
+			"isBackground": false
+		}
+	]
+}
